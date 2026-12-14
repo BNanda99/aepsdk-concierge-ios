@@ -64,7 +64,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
         }
 
         Concierge.setEdgeTrackingEnabled(enable: true)
-        FnbCardRegistration.register()
+        registerKingsCardRenderers()
 
         #if DEBUG
         // URLProtocol.registerClass isn't reliably consulted for ConciergeChatService's custom

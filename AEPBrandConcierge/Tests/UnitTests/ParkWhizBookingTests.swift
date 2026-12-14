@@ -188,9 +188,19 @@ final class ParkWhizBookingTests: XCTestCase {
         let context = try XCTUnwrap(root["conciergeContext"] as? [String: Any])
         XCTAssertEqual(Set(context.keys), ["userContext", "currentGame", "upcomingGame"])
         XCTAssertEqual(context["userContext"] as? NSDictionary,
-                       ["loggedIn": true, "hasAssignedSeat": true, "seatSection": "114", "isCourtside": false])
+                       ["loggedIn": true, "hasAssignedSeat": true, "seatSection": "114", "isCourtside": false,
+                        "ticketmasterId": "1C0064DABE167B8C"])
         let upcoming = try XCTUnwrap(context["upcomingGame"] as? [String: Any])
         XCTAssertEqual(upcoming["gameDateTimeUtc"] as? String, "2027-04-11T22:00:00.000Z")
         XCTAssertEqual(upcoming["homeTeam"] as? NSDictionary, ["name": "Heat", "teamAbbreviation": "MIA"])
+    }
+
+    func testHostFactsPublishDemoTicketmasterIdInUserContext() throws {
+        XCTAssertEqual(Set(KingsHostContext.demoFacts.keys), ["_sacramentokings"])
+        let root = try XCTUnwrap(KingsHostContext.demoFacts["_sacramentokings"] as? [String: Any])
+        let context = try XCTUnwrap(root["conciergeContext"] as? [String: Any])
+        let user = try XCTUnwrap(context["userContext"] as? [String: Any])
+        XCTAssertEqual(user["ticketmasterId"] as? String, "1C0064DABE167B8C")
+        XCTAssertNil(root["externalContext"])
     }
 }

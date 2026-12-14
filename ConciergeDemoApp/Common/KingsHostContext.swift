@@ -14,9 +14,14 @@ import Foundation
 import AEPBrandConcierge
 
 enum KingsHostContext {
+    /// Test Ticketmaster event ID used for parking lookups. Demo data, not a user ID.
+    static let demoTicketmasterId = "1C0064DABE167B8C"
+
     static var demoFacts: [String: Any] {
-        ["_sacramentokings": ["conciergeContext": [
-            "userContext": ["loggedIn": true, "hasAssignedSeat": true, "seatSection": "114", "isCourtside": false],
+        ["_sacramentokings": [
+         "conciergeContext": [
+            "userContext": ["loggedIn": true, "hasAssignedSeat": true, "seatSection": "114", "isCourtside": false,
+                            "ticketmasterId": demoTicketmasterId],
             "currentGame": game(date: "2026-04-14T23:30:00.000Z", status: "Finished", season: "2025-26",
                                 seasonType: "PlayIn", home: ("Hornets", "CHA"), away: ("Heat", "MIA")),
             "upcomingGame": game(date: "2027-04-11T22:00:00.000Z", status: "Scheduled", season: "2026-27",

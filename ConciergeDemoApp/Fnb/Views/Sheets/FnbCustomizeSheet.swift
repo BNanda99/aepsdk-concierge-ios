@@ -281,11 +281,11 @@ struct FnbCustomizeSheet: View {
                             lineWidth: instructionsFocused ? 2 : 1))
                 .accessibilityLabel(config.label)
                 .onChange(of: instructions) { newValue in
-                    if newValue.count > config.maxLength {
-                        instructions = String(newValue.prefix(config.maxLength))
-                    }
+                    let clamped = FnbNote.clamp(newValue, maxLength: config.maxLength)
+                    if clamped != newValue { instructions = clamped }
                 }
-            Text("\(instructions.count)/\(config.maxLength)")
+            // UTF-16 units, matching the clamp and the service's 140 limit.
+            Text("\(instructions.utf16.count)/\(config.maxLength)")
                 .font(.caption)
                 .foregroundColor(FnbStyle.secondaryText(theme))
                 .padding(.horizontal, 16)
@@ -351,8 +351,8 @@ struct FnbCustomizeSheet: View {
             return FnbModifierSelection(groupId: group.id, isMultiSelect: group.isMultiSelect,
                                         modifiers: modifiers.sorted(), options: group.options.map(\.id))
         }
-        let note = instructionsConfig == nil ? "" : PayloadRead.text(instructions)
-        add(choices, quantity, note.isEmpty ? nil : note)
+        let note = instructionsConfig.flatMap { FnbNote.sanitize(instructions, maxLength: $0.maxLength) }
+        add(choices, quantity, note)
         dismiss()
     }
 

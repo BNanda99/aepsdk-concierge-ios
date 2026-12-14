@@ -21,18 +21,30 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
+		0426057C18919B43280916AF /* FnbQuantityControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3244ACBB171BD0F3C37CE6 /* FnbQuantityControl.swift */; };
+		0717DCA492E68DFDCD83525C /* FnbOrderSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA85B88677433D5F17D9AC9B /* FnbOrderSummary.swift */; };
+		0751A77BCD21A0278CDD5C46 /* FnbHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502DCBE42D3EDB43F6386FAA /* FnbHandoff.swift */; };
+		09F2BCE74A8A7CB36B4A92E6 /* ParkingEventsMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133F5F3B5ABC74609D599FE8 /* ParkingEventsMapper.swift */; };
+		0AB875B2492913F7AE1139F9 /* FnbItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B820CCA777138E32C5028B /* FnbItem.swift */; };
+		0C233167CD6D3F57207C4934 /* PayloadRead.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DCD8CF893F64A0FB89815AA /* PayloadRead.swift */; };
+		0C8E093B21FA128804D0FC90 /* FnbStand.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA73B21659CC20E0B42E1F22 /* FnbStand.swift */; };
 		0D5EFC769B5F3CE86F6FA7D0 /* ConciergeAuthTokenResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B07E78363AE9961331E4702 /* ConciergeAuthTokenResolver.swift */; };
 		0E15473412FE7A5DABC68751 /* BuyNowMockURLProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A2D5C5ADB7CBBE5444DC5F7 /* BuyNowMockURLProtocol.swift */; };
 		0F1601732FADD64E0032EFD0 /* LinkHint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1601712FADD63D0032EFD0 /* LinkHint.swift */; };
 		0F1601752FAF7FA80032EFD0 /* MessageFeedbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1601742FAF7FA80032EFD0 /* MessageFeedbackView.swift */; };
+		111835CC7DAFB3DE9AFB02F5 /* FnbCartCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59CD0FC5F29C2C4EE9690F49 /* FnbCartCard.swift */; };
 		1297F79D2A9C4E61BBBE69DC /* ConciergeTrackingEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24070DF09312406A88B8F60F /* ConciergeTrackingEvent.swift */; };
+		13284429EAE46E1EC7A3EE15 /* FnbReservedLines.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7FC777D6B3A44EA8581B386 /* FnbReservedLines.swift */; };
+		16AED7A763C36AF714A0BCB3 /* FnbCustomizeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D4D7050087C2D602F1F73F /* FnbCustomizeSheet.swift */; };
+		18F5603AAC0C8F13E9030AEF /* ParkWhizBookingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F1181E23D1C094BCCA2F99 /* ParkWhizBookingSheet.swift */; };
+		1C64FA0B8364EED8F650D1F5 /* ParkingEventTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A397ACF04489910B03F745 /* ParkingEventTime.swift */; };
+		229FE5936CDD70657FA87FB6 /* FnbStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8F0E915051C0557AB5887B /* FnbStyle.swift */; };
 		24037ABB2EF3645E00FF4031 /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037AB82EF3645E00FF4031 /* InputController.swift */; };
 		24037ABC2EF3645E00FF4031 /* ChatController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037AB72EF3645E00FF4031 /* ChatController.swift */; };
 		24037ABD2EF3645E00FF4031 /* SpeechController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037AB92EF3645E00FF4031 /* SpeechController.swift */; };
 		24037AC22EF3648600FF4031 /* Concierge+PublicAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037ABF2EF3648600FF4031 /* Concierge+PublicAPI.swift */; };
 		24037AC32EF3648600FF4031 /* Concierge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037ABE2EF3648600FF4031 /* Concierge.swift */; };
 		24037AC42EF3648600FF4031 /* ConciergeConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037AC02EF3648600FF4031 /* ConciergeConstants.swift */; };
-		77C0A57E0000000000000001 /* ConciergeAppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C0A57E0000000000000002 /* ConciergeAppState.swift */; };
 		24037AD72EF364B000FF4031 /* Source.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037AD52EF364B000FF4031 /* Source.swift */; };
 		24037AD82EF364B000FF4031 /* FeedbackPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037ACE2EF364B000FF4031 /* FeedbackPayload.swift */; };
 		24037AD92EF364B000FF4031 /* FeedbackSentiment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24037ACF2EF364B000FF4031 /* FeedbackSentiment.swift */; };
@@ -101,17 +113,28 @@
 		24CAB3A62F45085400CEE013 /* View+WebViewPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CAB3A52F45083A00CEE013 /* View+WebViewPresenter.swift */; };
 		24CC5AB72F11CF2800484C0B /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CC5AB62F11CF2800484C0B /* SessionManager.swift */; };
 		2907A6419462F5F908EAF7F9 /* MessageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5EE8AC6DB678C5F5BEA41F8 /* MessageTests.swift */; };
+		2D45EB9A1CC755B3509F2843 /* FnbCurrency.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA269516DD9470F842C6F18F /* FnbCurrency.swift */; };
+		2FC982CE4FBED8C0136F5277 /* FnbCartCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59CD0FC5F29C2C4EE9690F49 /* FnbCartCard.swift */; };
 		303532C5E36667560B8E3352 /* ConciergeXDMContextStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6C8A8D300235DCA7C2130A1 /* ConciergeXDMContextStore.swift */; };
+		344D4E07B3124E44557C38A7 /* FnbButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = B188D45564AEE6A04AA26CEC /* FnbButtonStyles.swift */; };
 		3523A0148F1C41662548C065 /* BuyNowMockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4274A7A6D620553F44A2B4CD /* BuyNowMockView.swift */; };
+		35C173ABAD98C35FF8E83548 /* FnbCurrency.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA269516DD9470F842C6F18F /* FnbCurrency.swift */; };
 		3743A0FEC974D8BF598ACBBE /* BasicMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE4EA5F0D817FDEC1A8F6695 /* BasicMessageView.swift */; };
-		C3F8624C10234AB791040001 /* PrivacyNoticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F8624C10234AB791040002 /* PrivacyNoticeView.swift */; };
-		C3F8624C10234AB791040003 /* PrivacyNoticeSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F8624C10234AB791040004 /* PrivacyNoticeSnapshotTests.swift */; };
 		3BC69E9C64052B6BBCA4AE99 /* ProductDetailCardViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21378B0B68D3623005C3C79 /* ProductDetailCardViewTests.swift */; };
+		3C8A39A5A27C3DC021CD879E /* FnbMenuRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5414127CB482B3D055E9225 /* FnbMenuRuntime.swift */; };
+		3EC8E6BC6EF9BBD477BA5CF3 /* FnbTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = A19F688652163951D64A61AB /* FnbTag.swift */; };
 		41DAE6E472994C298C2E140A /* CheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F083DD30445434A872EF78A /* CheckoutView.swift */; };
+		4394B46DFD06279BB53CEF7D /* FnbThemeValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DEB8B8C552FDEB24DA88E9 /* FnbThemeValue.swift */; };
+		439A5FD2435D9FF4E0FFCB2F /* FnbThemeValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DEB8B8C552FDEB24DA88E9 /* FnbThemeValue.swift */; };
+		44CACE9EAD11966F1D301F80 /* FnbCardRegistration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85093EF19E944A95D1BD2D12 /* FnbCardRegistration.swift */; };
 		44D3D2BA6FCA570474FBD2B5 /* GeoURLConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9E7DD31CC1B008B43BF0F97 /* GeoURLConverter.swift */; };
 		C7A51E0B2F9A000100CEE013 /* CtaSummaryURLBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A51E0A2F9A000100CEE013 /* CtaSummaryURLBuilder.swift */; };
 		C7A51E0D2F9A000100CEE013 /* CtaSummaryURLBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A51E0C2F9A000100CEE013 /* CtaSummaryURLBuilderTests.swift */; };
 		C7A51E0F2F9A000100CEE013 /* CtaButtonViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A51E0E2F9A000100CEE013 /* CtaButtonViewTests.swift */; };
+		46BEBCC8779C1DA61C593ED2 /* FnbCardOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 023AAECCFFC21E29AD2D9347 /* FnbCardOptions.swift */; };
+		48900FDB84A9875A6416ED37 /* FnbTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = A19F688652163951D64A61AB /* FnbTag.swift */; };
+		48C0720F48B934B55D0629A0 /* FnbLocationTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EF0CA97C3BA1CE82CE98EB7 /* FnbLocationTile.swift */; };
+		4A814488336AB9902C997C5D /* FnbCustomizeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D4D7050087C2D602F1F73F /* FnbCustomizeSheet.swift */; };
 		4BF6A1221120149BCE43877D /* ComposerEditingViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B83AC8F6176F39468E33F041 /* ComposerEditingViewTests.swift */; };
 		4BF6A1221120149BCE43880D /* ChatComposerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B83AC8F6176F39468E33F051 /* ChatComposerTests.swift */; };
 		4C1738112E67C590003E88AF /* SourcesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1738102E67C590003E88AF /* SourcesListView.swift */; };
@@ -119,7 +142,6 @@
 		4C2923DA2E7E1CCD00D2D2C1 /* InputReducerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2923D92E7E1CCD00D2D2C1 /* InputReducerTests.swift */; };
 		4C2923DC2E7E20AB00D2D2C1 /* ConciergeChatViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2923DB2E7E20AB00D2D2C1 /* ConciergeChatViewModelTests.swift */; };
 		4C2923E02E7E223200D2D2C1 /* MockChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2923DF2E7E223200D2D2C1 /* MockChatService.swift */; };
-		AE0000030000000000000017 /* NativeCardTestCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000007 /* NativeCardTestCase.swift */; };
 		4C2923E22E7E226600D2D2C1 /* MockSpeechCapturer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2923E12E7E226600D2D2C1 /* MockSpeechCapturer.swift */; };
 		4C2923E42E7E27CA00D2D2C1 /* MockSpeaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2923E32E7E27CA00D2D2C1 /* MockSpeaker.swift */; };
 		4C2983452F6B7BA10057C927 /* CtaButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2983442F6B7BA10057C927 /* CtaButtonView.swift */; };
@@ -144,7 +166,6 @@
 		4C3A65DF2E5E913200EEEF3B /* MarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3A65DE2E5E913200EEEF3B /* MarkdownText.swift */; };
 		4C3A65E12E5E989E00EEEF3B /* MarkdownBlockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3A65E02E5E989E00EEEF3B /* MarkdownBlockView.swift */; };
 		4C3A65E32E5FBD1F00EEEF3B /* MarkdownRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3A65E22E5FBD1F00EEEF3B /* MarkdownRenderer.swift */; };
-		C3F8624C10234AB791040005 /* LinkedTextFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F8624C10234AB791040006 /* LinkedTextFormatter.swift */; };
 		4C3D5F982E67DBF700323738 /* RoundedCornerShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3D5F972E67DBF700323738 /* RoundedCornerShape.swift */; };
 		4C3D5F9A2E69068500323738 /* ConciergeResponsePlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3D5F992E69068500323738 /* ConciergeResponsePlaceholderView.swift */; };
 		4C3D5F9C2E6A693F00323738 /* CheckboxRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3D5F9B2E6A693F00323738 /* CheckboxRow.swift */; };
@@ -166,6 +187,8 @@
 		4CC11B2A2F68E31500EEF226 /* ConciergeLinkInterceptorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CC11B292F68E31500EEF226 /* ConciergeLinkInterceptorTests.swift */; };
 		4CC11B2C2F68FAD300EEF226 /* LinkHandlingTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CC11B2B2F68FAD300EEF226 /* LinkHandlingTestView.swift */; };
 		4CC11B302F69312B00EEF226 /* LinkTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CC11B2F2F69312B00EEF226 /* LinkTestView.swift */; };
+		96D25597333742A5A10CAFE6 /* IBMPlexSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2E65D19E623F4BF9A07E6172 /* IBMPlexSans-Regular.ttf */; };
+		5CD007B3026349008D9C5FF5 /* IBMPlexSans-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7E4B183E278E404C9264374E /* IBMPlexSans-OFL.txt */; };
 		4CDB0DB52EC6E887000B85D0 /* theme-default.json in Resources */ = {isa = PBXBuildFile; fileRef = 4CDB0DB42EC6E887000B85D0 /* theme-default.json */; };
 		4CDB0DBD2EC82C6B000B85D0 /* ThemeCSSConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CDB0DB82EC82C6B000B85D0 /* ThemeCSSConverter.swift */; };
 		4CDB0DBE2EC82C6B000B85D0 /* ThemeTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CDB0DBB2EC82C6B000B85D0 /* ThemeTypes.swift */; };
@@ -201,69 +224,98 @@
 		4CF60C122F000001008CE4F0 /* SnapshotTesting in Frameworks */ = {isa = PBXBuildFile; productRef = 4CF60C112F000001008CE4F0 /* SnapshotTesting */; };
 		530AC730701BA5C86CB7A0BE /* Pods_ConciergeDemoApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FB42E7AE9D05AC522020848C /* Pods_ConciergeDemoApp.framework */; };
 		55C58A59A70A4F50B92C86CE /* ConciergeTrackingEventTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D9C260CABEC46C3A3D97218 /* ConciergeTrackingEventTests.swift */; };
+		584539767601EEAFF657CB73 /* FnbImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EB3B1AA13667C8BBCE5E57 /* FnbImage.swift */; };
 		5C6490E414BE8CEB6D219998 /* ConciergeXDMContextStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FFDD23E07E0F08B759C10EE /* ConciergeXDMContextStoreTests.swift */; };
+		5CF2C4D83E389110D9BF726C /* FnbOrderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E958BB8E1C6D7F9BA664FBAB /* FnbOrderStore.swift */; };
+		5F5AB01BEF241A770F86F49E /* FnbLocationsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05A81830F7ED001FA6C47531 /* FnbLocationsCard.swift */; };
 		600E9EA5E91D0A6999BFA625 /* SpeechCapturerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78116DF64B3E7886464E3576 /* SpeechCapturerTests.swift */; };
+		6212CEAE6CE1E7B8804995C7 /* ParkingEventsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA8D93BF1F538EEC2AEBA29 /* ParkingEventsCard.swift */; };
+		63EB268EED3F90049BCE2D4E /* FnbStand.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA73B21659CC20E0B42E1F22 /* FnbStand.swift */; };
+		65FF019692DEC9B403EDC4CF /* ParkWhizWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75EECD172349402F96464E09 /* ParkWhizWebView.swift */; };
+		6674AEDB1D7FC3CFD49C38AC /* FnbActionRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18880E5F2FDAA172380D6F19 /* FnbActionRuntime.swift */; };
+		6AA850D9CA383C5202A3A458 /* ParkWhizBookingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C273655FB82E09A247F3E15E /* ParkWhizBookingStore.swift */; };
+		6E0376AE3FEB8FA7F0C3857B /* ParkWhizWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75EECD172349402F96464E09 /* ParkWhizWebView.swift */; };
+		72D5CF2ABC9B82725F04C63E /* FnbMenuCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 578983553E691F5C8E0C0495 /* FnbMenuCard.swift */; };
+		74EB53514ABA1AD66B63D7A6 /* FnbCategoryChips.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8AE3C00B1AF786D4C5B1019 /* FnbCategoryChips.swift */; };
 		75DDC0EEF67378753C51DA39 /* ConciergeResolveSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDCB026AE1D66F2D18D30A74 /* ConciergeResolveSessionTests.swift */; };
+		77C0A57E0000000000000001 /* ConciergeAppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C0A57E0000000000000002 /* ConciergeAppState.swift */; };
+		7AE4CE173434940253D18BD0 /* ParkWhizBookingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F1181E23D1C094BCCA2F99 /* ParkWhizBookingSheet.swift */; };
+		7D0BACEF2C142272126B8458 /* FnbBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0038414C8EAEB8F5630B23A2 /* FnbBadge.swift */; };
+		7D31B82928E15C1A40DEB18F /* FnbMenuRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5414127CB482B3D055E9225 /* FnbMenuRuntime.swift */; };
+		80E348E5ACFEF2746811DB96 /* ParkingEventsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA8D93BF1F538EEC2AEBA29 /* ParkingEventsCard.swift */; };
 		81D89C27C0B9688C2F67145B /* ConciergeDataHandoffEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0593DF64A8406DD1C1916E49 /* ConciergeDataHandoffEvent.swift */; };
+		853DAECFBA4F0FFB1DE884DB /* ParkingEventsMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133F5F3B5ABC74609D599FE8 /* ParkingEventsMapper.swift */; };
 		8FF3F9C5826960C024A007F2 /* ConciergeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9057D312438A622C7A60A81 /* ConciergeTests.swift */; };
 		942FC5542F55AABBD1818D06 /* MessageListViewShouldFillRemainingHeightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62777C5A2D1238AD286ECB85 /* MessageListViewShouldFillRemainingHeightTests.swift */; };
 		9AC954A5C5714A1E8514A4C0 /* Pods_AEPBrandConcierge.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AF5ED24D4568F21DDE8084B7 /* Pods_AEPBrandConcierge.framework */; };
+		9E2279AB999D988E77531D6E /* FnbLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E12E49D1EB37D7468F7DF9 /* FnbLine.swift */; };
+		A012E16CB2BB0199417A64EA /* FnbMenuCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 578983553E691F5C8E0C0495 /* FnbMenuCard.swift */; };
 		A017E57000000000000000A1 /* AuthTokenTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A017E57000000000000000A2 /* AuthTokenTestView.swift */; };
 		A1B2C3D40001000100010001 /* ConciergeHeaderConfigTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40001000100010002 /* ConciergeHeaderConfigTests.swift */; };
+		A4BC85B10918D3EA4D858ED2 /* FnbOrderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E958BB8E1C6D7F9BA664FBAB /* FnbOrderStore.swift */; };
+		A4C786E2CAEBDFA46396C802 /* FnbReservedLines.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7FC777D6B3A44EA8581B386 /* FnbReservedLines.swift */; };
+		A6F3C398A00E0A3906380702 /* ParkingEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67E1A2AB14216A31EE99BB5 /* ParkingEvent.swift */; };
+		A6FAA20D7A4B968E3CAA7598 /* FnbMenuItemCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 171BC50A41CCC613E844CC59 /* FnbMenuItemCard.swift */; };
 		ABDEBF4434DB0A9044A9E92E /* GeoURLConverterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE6132A7C818AB7E802856BA /* GeoURLConverterTests.swift */; };
+		ACB88E3135997820EEAD0218 /* FnbHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502DCBE42D3EDB43F6386FAA /* FnbHandoff.swift */; };
 		AE0000010000000000000011 /* CardJSONValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000001 /* CardJSONValue.swift */; };
 		AE0000010000000000000012 /* NativeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000002 /* NativeCard.swift */; };
 		AE0000010000000000000013 /* NativeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000003 /* NativeCardView.swift */; };
-		AE0000040000000000000011 /* AttachedPromptSuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000040000000000000001 /* AttachedPromptSuggestionsView.swift */; };
 		AE0000010000000000000014 /* NativeCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000004 /* NativeCardTests.swift */; };
-		AE0000040000000000000012 /* MessageListViewAttachedSuggestionsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000040000000000000002 /* MessageListViewAttachedSuggestionsTests.swift */; };
+		AE0000010000000000000018 /* FnbModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000007 /* FnbModelsTests.swift */; };
+		AE0000010000000000000028 /* FnbCardsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000029 /* FnbCardsTests.swift */; };
+		AE0000010000000000000046 /* LocalAssetImageViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000045 /* LocalAssetImageViewTests.swift */; };
+		AE0000010000000000000057 /* KingsHostContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000056 /* KingsHostContext.swift */; };
+		AE0000010000000000000058 /* KingsHostContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000056 /* KingsHostContext.swift */; };
+		AE0000010000000000000060 /* ParkWhizBookingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000059 /* ParkWhizBookingTests.swift */; };
+		AE0000020000000000000011 /* NativeCardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000020000000000000001 /* NativeCardStore.swift */; };
+		AE0000020000000000000012 /* ResponseElementResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000020000000000000002 /* ResponseElementResolver.swift */; };
 		AE0000030000000000000011 /* NativeCardStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000001 /* NativeCardStoreTests.swift */; };
 		AE0000030000000000000012 /* ResponseElementResolverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000002 /* ResponseElementResolverTests.swift */; };
 		AE0000030000000000000013 /* CardJSONValueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000003 /* CardJSONValueTests.swift */; };
 		AE0000030000000000000014 /* ChatControllerNativeCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000004 /* ChatControllerNativeCardTests.swift */; };
 		AE0000030000000000000015 /* NativeCardViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000005 /* NativeCardViewTests.swift */; };
-		AE0000030000000000000018 /* MessageListViewNativeRowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000008 /* MessageListViewNativeRowTests.swift */; };
 		AE0000030000000000000016 /* AttachedPromptSuggestionsViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000006 /* AttachedPromptSuggestionsViewTests.swift */; };
-		AE0000020000000000000011 /* NativeCardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000020000000000000001 /* NativeCardStore.swift */; };
-		AE0000020000000000000012 /* ResponseElementResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000020000000000000002 /* ResponseElementResolver.swift */; };
-		AE0000010000000000000015 /* FnbModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000005 /* FnbModels.swift */; };
-		AE0000010000000000000048 /* ParkingCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000047 /* ParkingCards.swift */; };
-		AE0000010000000000000049 /* ParkingCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000047 /* ParkingCards.swift */; };
-		AE0000010000000000000051 /* PayloadRead.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000050 /* PayloadRead.swift */; };
-		AE0000010000000000000052 /* PayloadRead.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000050 /* PayloadRead.swift */; };
-		AE0000010000000000000054 /* ParkWhizBooking.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000053 /* ParkWhizBooking.swift */; };
-		AE0000010000000000000055 /* ParkWhizBooking.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000053 /* ParkWhizBooking.swift */; };
-		AE0000010000000000000057 /* KingsHostContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000056 /* KingsHostContext.swift */; };
-		AE0000010000000000000058 /* KingsHostContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000056 /* KingsHostContext.swift */; };
-		AE0000010000000000000060 /* ParkWhizBookingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000059 /* ParkWhizBookingTests.swift */; };
-		AE0000010000000000000016 /* FnbCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000006 /* FnbCards.swift */; };
-		AE0000010000000000000025 /* FnbMenuItemCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000024 /* FnbMenuItemCard.swift */; };
-		AE0000010000000000000026 /* FnbMenuItemCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000024 /* FnbMenuItemCard.swift */; };
-		AE0000010000000000000027 /* FnbCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000006 /* FnbCards.swift */; };
-		AE0000010000000000000035 /* FnbLocationTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000030 /* FnbLocationTile.swift */; };
-		AE0000010000000000000040 /* FnbLocationTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000030 /* FnbLocationTile.swift */; };
-		AE0000010000000000000036 /* FnbCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000031 /* FnbCarousel.swift */; };
-		AE0000010000000000000041 /* FnbCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000031 /* FnbCarousel.swift */; };
-		AE0000010000000000000037 /* FnbQuantityControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000032 /* FnbQuantityControl.swift */; };
-		AE0000010000000000000042 /* FnbQuantityControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000032 /* FnbQuantityControl.swift */; };
-		AE0000010000000000000038 /* FnbCategoryChips.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000033 /* FnbCategoryChips.swift */; };
-		AE0000010000000000000043 /* FnbCategoryChips.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000033 /* FnbCategoryChips.swift */; };
-		AE0000010000000000000039 /* FnbCustomizeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000034 /* FnbCustomizeSheet.swift */; };
-		AE0000010000000000000044 /* FnbCustomizeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000034 /* FnbCustomizeSheet.swift */; };
-		AE0000010000000000000028 /* FnbCardsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000029 /* FnbCardsTests.swift */; };
-		AE0000010000000000000017 /* FnbModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000005 /* FnbModels.swift */; };
-		AE0000010000000000000018 /* FnbModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000007 /* FnbModelsTests.swift */; };
-		AE0000010000000000000046 /* LocalAssetImageViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000010000000000000045 /* LocalAssetImageViewTests.swift */; };
+		AE0000030000000000000017 /* NativeCardTestCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000007 /* NativeCardTestCase.swift */; };
+		AE0000030000000000000018 /* MessageListViewNativeRowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000030000000000000008 /* MessageListViewNativeRowTests.swift */; };
+		AE0000040000000000000011 /* AttachedPromptSuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000040000000000000001 /* AttachedPromptSuggestionsView.swift */; };
+		AE0000040000000000000012 /* MessageListViewAttachedSuggestionsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0000040000000000000002 /* MessageListViewAttachedSuggestionsTests.swift */; };
+		AE1024914B70B09AF757044E /* ParkingEventTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A397ACF04489910B03F745 /* ParkingEventTime.swift */; };
+		B17B3591046FBBA67BB11BCF /* FnbLocationsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05A81830F7ED001FA6C47531 /* FnbLocationsCard.swift */; };
+		B25C8FE99F9FC6BE80F5B7D8 /* FnbImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EB3B1AA13667C8BBCE5E57 /* FnbImage.swift */; };
 		B283F5767264476781252EEC /* ConciergeCardTapHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49180BEE1E2A4439AC75F403 /* ConciergeCardTapHandler.swift */; };
+		B46303661D0076D32960465D /* ParkWhizPurchase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9CCB46A774CB2DA39C84F5 /* ParkWhizPurchase.swift */; };
+		B5B3E2F527E2E31D1D2C341D /* FnbCategoryChips.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8AE3C00B1AF786D4C5B1019 /* FnbCategoryChips.swift */; };
 		B6B082EF543410FE5586506E /* AudioWaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4C57535CE2A722B6A0CC54 /* AudioWaveformView.swift */; };
+		B7A296A76E22E272B0FAEEC3 /* FnbCardOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 023AAECCFFC21E29AD2D9347 /* FnbCardOptions.swift */; };
+		BA3588BCF3BA4658A7C2F502 /* ParkWhizBookingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C273655FB82E09A247F3E15E /* ParkWhizBookingStore.swift */; };
+		BAD38E3F84E7AED9880EBADC /* FnbButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = B188D45564AEE6A04AA26CEC /* FnbButtonStyles.swift */; };
+		BBFA5D399626D5D797ABD984 /* FnbBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0038414C8EAEB8F5630B23A2 /* FnbBadge.swift */; };
+		BD1FEF6B5E284CD0063B9986 /* FnbQuantityControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3244ACBB171BD0F3C37CE6 /* FnbQuantityControl.swift */; };
+		C0A33A6AD71A687754CD4317 /* FnbActionRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18880E5F2FDAA172380D6F19 /* FnbActionRuntime.swift */; };
+		C3F8624C10234AB791040001 /* PrivacyNoticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F8624C10234AB791040002 /* PrivacyNoticeView.swift */; };
+		C3F8624C10234AB791040003 /* PrivacyNoticeSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F8624C10234AB791040004 /* PrivacyNoticeSnapshotTests.swift */; };
+		C3F8624C10234AB791040005 /* LinkedTextFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F8624C10234AB791040006 /* LinkedTextFormatter.swift */; };
+		CA940FABE8F5BAA1EA43F455 /* FnbItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B820CCA777138E32C5028B /* FnbItem.swift */; };
 		CCA3039F65F45F6F18B0801D /* WhiteSpaceReservationSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8A6DBE18A82A94A689AF8E /* WhiteSpaceReservationSnapshotTests.swift */; };
+		CE1964A824E8DE8DB4DA6AFA /* FnbCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F25B8E38313ABF02B14423F6 /* FnbCarousel.swift */; };
 		D000ECC120251120000000A1 /* ConciergeEventTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D000ECC120251120000000A0 /* ConciergeEventTracker.swift */; };
+		D1D01B4FA6E1E33D5F528D36 /* ParkWhizPurchase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9CCB46A774CB2DA39C84F5 /* ParkWhizPurchase.swift */; };
+		D2AAABFDC82F6B45EF0BA9ED /* FnbLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E12E49D1EB37D7468F7DF9 /* FnbLine.swift */; };
 		D41A7C9E3B2F48A15E6C0917 /* ProductCardCarouselSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E72B9D4A1C5F63B08A2E7D31 /* ProductCardCarouselSnapshotTests.swift */; };
+		D42FA9E11D002EF018CAC1CB /* FnbCardRegistration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85093EF19E944A95D1BD2D12 /* FnbCardRegistration.swift */; };
 		D680B287B96F87A9860DFCD4 /* TestingHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908306C0ADD3A3C6A0992252 /* TestingHubView.swift */; };
+		D6C82C4986C3525A2B719CBE /* FnbLocationTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EF0CA97C3BA1CE82CE98EB7 /* FnbLocationTile.swift */; };
+		D7E523EA415356C4EBCCBE91 /* FnbCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F25B8E38313ABF02B14423F6 /* FnbCarousel.swift */; };
+		E20B0C6DDD12CD3AB90147B2 /* FnbStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8F0E915051C0557AB5887B /* FnbStyle.swift */; };
+		E5B0744AE95F090700577A7D /* ParkingEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67E1A2AB14216A31EE99BB5 /* ParkingEvent.swift */; };
+		EA28862537590E8996865AEC /* FnbOrderSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA85B88677433D5F17D9AC9B /* FnbOrderSummary.swift */; };
 		F00100000000000000000001 /* tapin2_stage_raw.json in Resources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000001 /* tapin2_stage_raw.json */; };
 		F00100000000000000000002 /* tapin2_stage_cart_add.json in Resources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000002 /* tapin2_stage_cart_add.json */; };
 		F00100000000000000000003 /* tapin2_stage_cart_add_single.json in Resources */ = {isa = PBXBuildFile; fileRef = F00200000000000000000003 /* tapin2_stage_cart_add_single.json */; };
+		F09F3EC4481733DD63760649 /* FnbMenuItemCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 171BC50A41CCC613E844CC59 /* FnbMenuItemCard.swift */; };
 		FD89E045080E424A53837DC5 /* Pods_UnitTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C499727DAE8BD01BA05537D1 /* Pods_UnitTests.framework */; };
+		FE416BC63B81B29CCEA1D4BD /* PayloadRead.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DCD8CF893F64A0FB89815AA /* PayloadRead.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -312,12 +364,21 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		0038414C8EAEB8F5630B23A2 /* FnbBadge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbBadge.swift; path = Fnb/Views/Components/FnbBadge.swift; sourceTree = "<group>"; };
+		01DEB8B8C552FDEB24DA88E9 /* FnbThemeValue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbThemeValue.swift; path = Fnb/Theme/FnbThemeValue.swift; sourceTree = "<group>"; };
+		023AAECCFFC21E29AD2D9347 /* FnbCardOptions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbCardOptions.swift; path = Fnb/Configuration/FnbCardOptions.swift; sourceTree = "<group>"; };
 		0593DF64A8406DD1C1916E49 /* ConciergeDataHandoffEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeDataHandoffEvent.swift; sourceTree = "<group>"; };
+		05A81830F7ED001FA6C47531 /* FnbLocationsCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbLocationsCard.swift; path = Fnb/Views/Cards/FnbLocationsCard.swift; sourceTree = "<group>"; };
 		0D4C57535CE2A722B6A0CC54 /* AudioWaveformView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AudioWaveformView.swift; sourceTree = "<group>"; };
 		0F1601712FADD63D0032EFD0 /* LinkHint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkHint.swift; sourceTree = "<group>"; };
 		0F1601742FAF7FA80032EFD0 /* MessageFeedbackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageFeedbackView.swift; sourceTree = "<group>"; };
 		0FFDD23E07E0F08B759C10EE /* ConciergeXDMContextStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConciergeXDMContextStoreTests.swift; sourceTree = "<group>"; };
+		133F5F3B5ABC74609D599FE8 /* ParkingEventsMapper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkingEventsMapper.swift; path = Parking/Models/ParkingEventsMapper.swift; sourceTree = "<group>"; };
+		13EB3B1AA13667C8BBCE5E57 /* FnbImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbImage.swift; path = Fnb/Views/Components/FnbImage.swift; sourceTree = "<group>"; };
+		171BC50A41CCC613E844CC59 /* FnbMenuItemCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbMenuItemCard.swift; path = Fnb/Views/Tiles/FnbMenuItemCard.swift; sourceTree = "<group>"; };
 		18212DD855ADEEFDFE97322B /* Pods-UnitTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UnitTests.debug.xcconfig"; path = "Target Support Files/Pods-UnitTests/Pods-UnitTests.debug.xcconfig"; sourceTree = "<group>"; };
+		18880E5F2FDAA172380D6F19 /* FnbActionRuntime.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbActionRuntime.swift; path = Fnb/State/FnbActionRuntime.swift; sourceTree = "<group>"; };
+		1EF0CA97C3BA1CE82CE98EB7 /* FnbLocationTile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbLocationTile.swift; path = Fnb/Views/Tiles/FnbLocationTile.swift; sourceTree = "<group>"; };
 		1F083DD30445434A872EF78A /* CheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutView.swift; sourceTree = "<group>"; };
 		202C8B02213B468D0644D4CA /* Pods-ConciergeDemoApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ConciergeDemoApp.release.xcconfig"; path = "Target Support Files/Pods-ConciergeDemoApp/Pods-ConciergeDemoApp.release.xcconfig"; sourceTree = "<group>"; };
 		24037AB72EF3645E00FF4031 /* ChatController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatController.swift; sourceTree = "<group>"; };
@@ -326,7 +387,6 @@
 		24037ABE2EF3648600FF4031 /* Concierge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Concierge.swift; sourceTree = "<group>"; };
 		24037ABF2EF3648600FF4031 /* Concierge+PublicAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Concierge+PublicAPI.swift"; sourceTree = "<group>"; };
 		24037AC02EF3648600FF4031 /* ConciergeConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeConstants.swift; sourceTree = "<group>"; };
-		77C0A57E0000000000000002 /* ConciergeAppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeAppState.swift; sourceTree = "<group>"; };
 		24037AC52EF364B000FF4031 /* ChatState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatState.swift; sourceTree = "<group>"; };
 		24037AC62EF364B000FF4031 /* CitationDecoration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitationDecoration.swift; sourceTree = "<group>"; };
 		24037AC72EF364B000FF4031 /* CitationMarker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitationMarker.swift; sourceTree = "<group>"; };
@@ -399,6 +459,8 @@
 		24CC5AB62F11CF2800484C0B /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
 		2A8803C559E307362EE94BF3 /* Pods-AEPBrandConciergeTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPBrandConciergeTests.release.xcconfig"; path = "Target Support Files/Pods-AEPBrandConciergeTests/Pods-AEPBrandConciergeTests.release.xcconfig"; sourceTree = "<group>"; };
 		2B07E78363AE9961331E4702 /* ConciergeAuthTokenResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeAuthTokenResolver.swift; sourceTree = "<group>"; };
+		2C9CCB46A774CB2DA39C84F5 /* ParkWhizPurchase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkWhizPurchase.swift; path = Parking/ParkWhiz/ParkWhizPurchase.swift; sourceTree = "<group>"; };
+		2DCD8CF893F64A0FB89815AA /* PayloadRead.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PayloadRead.swift; path = Common/PayloadRead.swift; sourceTree = "<group>"; };
 		4274A7A6D620553F44A2B4CD /* BuyNowMockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuyNowMockView.swift; sourceTree = "<group>"; };
 		49180BEE1E2A4439AC75F403 /* ConciergeCardTapHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeCardTapHandler.swift; sourceTree = "<group>"; };
 		4C1738102E67C590003E88AF /* SourcesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourcesListView.swift; sourceTree = "<group>"; };
@@ -406,7 +468,6 @@
 		4C2923D92E7E1CCD00D2D2C1 /* InputReducerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputReducerTests.swift; sourceTree = "<group>"; };
 		4C2923DB2E7E20AB00D2D2C1 /* ConciergeChatViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeChatViewModelTests.swift; sourceTree = "<group>"; };
 		4C2923DF2E7E223200D2D2C1 /* MockChatService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockChatService.swift; sourceTree = "<group>"; };
-		AE0000030000000000000007 /* NativeCardTestCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardTestCase.swift; sourceTree = "<group>"; };
 		4C2923E12E7E226600D2D2C1 /* MockSpeechCapturer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockSpeechCapturer.swift; sourceTree = "<group>"; };
 		4C2923E32E7E27CA00D2D2C1 /* MockSpeaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockSpeaker.swift; sourceTree = "<group>"; };
 		4C2983442F6B7BA10057C927 /* CtaButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CtaButtonView.swift; sourceTree = "<group>"; };
@@ -431,7 +492,6 @@
 		4C3A65DE2E5E913200EEEF3B /* MarkdownText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownText.swift; sourceTree = "<group>"; };
 		4C3A65E02E5E989E00EEEF3B /* MarkdownBlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownBlockView.swift; sourceTree = "<group>"; };
 		4C3A65E22E5FBD1F00EEEF3B /* MarkdownRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownRenderer.swift; sourceTree = "<group>"; };
-		C3F8624C10234AB791040006 /* LinkedTextFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkedTextFormatter.swift; sourceTree = "<group>"; };
 		4C3D5F972E67DBF700323738 /* RoundedCornerShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundedCornerShape.swift; sourceTree = "<group>"; };
 		4C3D5F992E69068500323738 /* ConciergeResponsePlaceholderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeResponsePlaceholderView.swift; sourceTree = "<group>"; };
 		4C3D5F9B2E6A693F00323738 /* CheckboxRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckboxRow.swift; sourceTree = "<group>"; };
@@ -453,6 +513,8 @@
 		4CC11B292F68E31500EEF226 /* ConciergeLinkInterceptorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeLinkInterceptorTests.swift; sourceTree = "<group>"; };
 		4CC11B2B2F68FAD300EEF226 /* LinkHandlingTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkHandlingTestView.swift; sourceTree = "<group>"; };
 		4CC11B2F2F69312B00EEF226 /* LinkTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkTestView.swift; sourceTree = "<group>"; };
+		2E65D19E623F4BF9A07E6172 /* IBMPlexSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "IBMPlexSans-Regular.ttf"; path = "Fonts/IBMPlexSans-Regular.ttf"; sourceTree = "<group>"; };
+		7E4B183E278E404C9264374E /* IBMPlexSans-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = "IBMPlexSans-OFL.txt"; path = "Fonts/IBMPlexSans-OFL.txt"; sourceTree = "<group>"; };
 		4CDB0DB42EC6E887000B85D0 /* theme-default.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "theme-default.json"; sourceTree = "<group>"; };
 		4CDB0DB62EC82C6B000B85D0 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		4CDB0DB82EC82C6B000B85D0 /* ThemeCSSConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeCSSConverter.swift; sourceTree = "<group>"; };
@@ -485,71 +547,88 @@
 		4CF60BF72F0F2DF4008CE4F0 /* ConciergePressableButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergePressableButtonStyle.swift; sourceTree = "<group>"; };
 		4CF60BF82F0F2DF4008CE4F0 /* FeedbackIconButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackIconButton.swift; sourceTree = "<group>"; };
 		4CF60BFD2F0F2E00008CE4F0 /* ComposerSendButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerSendButtonStyle.swift; sourceTree = "<group>"; };
+		502DCBE42D3EDB43F6386FAA /* FnbHandoff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbHandoff.swift; path = Fnb/Actions/FnbHandoff.swift; sourceTree = "<group>"; };
+		54E12E49D1EB37D7468F7DF9 /* FnbLine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbLine.swift; path = Fnb/Models/FnbLine.swift; sourceTree = "<group>"; };
+		578983553E691F5C8E0C0495 /* FnbMenuCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbMenuCard.swift; path = Fnb/Views/Cards/FnbMenuCard.swift; sourceTree = "<group>"; };
+		59CD0FC5F29C2C4EE9690F49 /* FnbCartCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbCartCard.swift; path = Fnb/Views/Cards/FnbCartCard.swift; sourceTree = "<group>"; };
 		62777C5A2D1238AD286ECB85 /* MessageListViewShouldFillRemainingHeightTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageListViewShouldFillRemainingHeightTests.swift; sourceTree = "<group>"; };
+		75EECD172349402F96464E09 /* ParkWhizWebView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkWhizWebView.swift; path = Parking/ParkWhiz/ParkWhizWebView.swift; sourceTree = "<group>"; };
+		76A397ACF04489910B03F745 /* ParkingEventTime.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkingEventTime.swift; path = Parking/Models/ParkingEventTime.swift; sourceTree = "<group>"; };
+		77C0A57E0000000000000002 /* ConciergeAppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeAppState.swift; sourceTree = "<group>"; };
 		77E8779C1207FDDE566FCEAC /* Pods-UnitTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UnitTests.release.xcconfig"; path = "Target Support Files/Pods-UnitTests/Pods-UnitTests.release.xcconfig"; sourceTree = "<group>"; };
 		78116DF64B3E7886464E3576 /* SpeechCapturerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechCapturerTests.swift; sourceTree = "<group>"; };
 		7D9C260CABEC46C3A3D97218 /* ConciergeTrackingEventTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeTrackingEventTests.swift; sourceTree = "<group>"; };
+		7E3244ACBB171BD0F3C37CE6 /* FnbQuantityControl.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbQuantityControl.swift; path = Fnb/Views/Components/FnbQuantityControl.swift; sourceTree = "<group>"; };
+		85093EF19E944A95D1BD2D12 /* FnbCardRegistration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbCardRegistration.swift; path = Registration/FnbCardRegistration.swift; sourceTree = "<group>"; };
 		8A2D5C5ADB7CBBE5444DC5F7 /* BuyNowMockURLProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuyNowMockURLProtocol.swift; sourceTree = "<group>"; };
 		908306C0ADD3A3C6A0992252 /* TestingHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestingHubView.swift; sourceTree = "<group>"; };
 		A017E57000000000000000A2 /* AuthTokenTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthTokenTestView.swift; sourceTree = "<group>"; };
+		A19F688652163951D64A61AB /* FnbTag.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbTag.swift; path = Fnb/Views/Components/FnbTag.swift; sourceTree = "<group>"; };
 		A1B2C3D40001000100010002 /* ConciergeHeaderConfigTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeHeaderConfigTests.swift; sourceTree = "<group>"; };
 		A609B1D994354F9C6B8622C5 /* Pods-AEPBrandConcierge.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPBrandConcierge.release.xcconfig"; path = "Target Support Files/Pods-AEPBrandConcierge/Pods-AEPBrandConcierge.release.xcconfig"; sourceTree = "<group>"; };
 		A9553D91AA7C6E5EFCB2DEFC /* Pods-AEPBrandConciergeTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPBrandConciergeTests.debug.xcconfig"; path = "Target Support Files/Pods-AEPBrandConciergeTests/Pods-AEPBrandConciergeTests.debug.xcconfig"; sourceTree = "<group>"; };
+		AA269516DD9470F842C6F18F /* FnbCurrency.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbCurrency.swift; path = Fnb/Models/FnbCurrency.swift; sourceTree = "<group>"; };
 		AE0000010000000000000001 /* CardJSONValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardJSONValue.swift; sourceTree = "<group>"; };
 		AE0000010000000000000002 /* NativeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCard.swift; sourceTree = "<group>"; };
 		AE0000010000000000000003 /* NativeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardView.swift; sourceTree = "<group>"; };
-		AE0000040000000000000001 /* AttachedPromptSuggestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachedPromptSuggestionsView.swift; sourceTree = "<group>"; };
 		AE0000010000000000000004 /* NativeCardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardTests.swift; sourceTree = "<group>"; };
-		AE0000040000000000000002 /* MessageListViewAttachedSuggestionsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageListViewAttachedSuggestionsTests.swift; sourceTree = "<group>"; };
+		AE0000010000000000000007 /* FnbModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnbModelsTests.swift; sourceTree = "<group>"; };
+		AE0000010000000000000029 /* FnbCardsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnbCardsTests.swift; sourceTree = "<group>"; };
+		AE0000010000000000000045 /* LocalAssetImageViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAssetImageViewTests.swift; sourceTree = "<group>"; };
+		AE0000010000000000000056 /* KingsHostContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Common/KingsHostContext.swift; sourceTree = "<group>"; };
+		AE0000010000000000000059 /* ParkWhizBookingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkWhizBookingTests.swift; sourceTree = "<group>"; };
+		AE0000020000000000000001 /* NativeCardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardStore.swift; sourceTree = "<group>"; };
+		AE0000020000000000000002 /* ResponseElementResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseElementResolver.swift; sourceTree = "<group>"; };
 		AE0000030000000000000001 /* NativeCardStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardStoreTests.swift; sourceTree = "<group>"; };
 		AE0000030000000000000002 /* ResponseElementResolverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseElementResolverTests.swift; sourceTree = "<group>"; };
 		AE0000030000000000000003 /* CardJSONValueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardJSONValueTests.swift; sourceTree = "<group>"; };
 		AE0000030000000000000004 /* ChatControllerNativeCardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatControllerNativeCardTests.swift; sourceTree = "<group>"; };
 		AE0000030000000000000005 /* NativeCardViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardViewTests.swift; sourceTree = "<group>"; };
-		AE0000030000000000000008 /* MessageListViewNativeRowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageListViewNativeRowTests.swift; sourceTree = "<group>"; };
 		AE0000030000000000000006 /* AttachedPromptSuggestionsViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachedPromptSuggestionsViewTests.swift; sourceTree = "<group>"; };
-		AE0000020000000000000001 /* NativeCardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardStore.swift; sourceTree = "<group>"; };
-		AE0000020000000000000002 /* ResponseElementResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseElementResolver.swift; sourceTree = "<group>"; };
-		AE0000010000000000000005 /* FnbModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/FnbModels.swift; sourceTree = "<group>"; };
-		AE0000010000000000000047 /* ParkingCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Parking/ParkingCards.swift; sourceTree = "<group>"; };
-		AE0000010000000000000050 /* PayloadRead.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Common/PayloadRead.swift; sourceTree = "<group>"; };
-		AE0000010000000000000053 /* ParkWhizBooking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Parking/ParkWhizBooking.swift; sourceTree = "<group>"; };
-		AE0000010000000000000056 /* KingsHostContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Common/KingsHostContext.swift; sourceTree = "<group>"; };
-		AE0000010000000000000059 /* ParkWhizBookingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkWhizBookingTests.swift; sourceTree = "<group>"; };
-		AE0000010000000000000006 /* FnbCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/Views/FnbCards.swift; sourceTree = "<group>"; };
-		AE0000010000000000000024 /* FnbMenuItemCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/Views/FnbMenuItemCard.swift; sourceTree = "<group>"; };
-		AE0000010000000000000030 /* FnbLocationTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/Views/FnbLocationTile.swift; sourceTree = "<group>"; };
-		AE0000010000000000000031 /* FnbCarousel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/Views/FnbCarousel.swift; sourceTree = "<group>"; };
-		AE0000010000000000000032 /* FnbQuantityControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/Views/FnbQuantityControl.swift; sourceTree = "<group>"; };
-		AE0000010000000000000033 /* FnbCategoryChips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/Views/FnbCategoryChips.swift; sourceTree = "<group>"; };
-		AE0000010000000000000034 /* FnbCustomizeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fnb/Views/FnbCustomizeSheet.swift; sourceTree = "<group>"; };
-		AE0000010000000000000029 /* FnbCardsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnbCardsTests.swift; sourceTree = "<group>"; };
-		AE0000010000000000000007 /* FnbModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnbModelsTests.swift; sourceTree = "<group>"; };
-		AE0000010000000000000045 /* LocalAssetImageViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAssetImageViewTests.swift; sourceTree = "<group>"; };
+		AE0000030000000000000007 /* NativeCardTestCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCardTestCase.swift; sourceTree = "<group>"; };
+		AE0000030000000000000008 /* MessageListViewNativeRowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageListViewNativeRowTests.swift; sourceTree = "<group>"; };
+		AE0000040000000000000001 /* AttachedPromptSuggestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachedPromptSuggestionsView.swift; sourceTree = "<group>"; };
+		AE0000040000000000000002 /* MessageListViewAttachedSuggestionsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageListViewAttachedSuggestionsTests.swift; sourceTree = "<group>"; };
 		AE4EA5F0D817FDEC1A8F6695 /* BasicMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicMessageView.swift; sourceTree = "<group>"; };
-		C3F8624C10234AB791040002 /* PrivacyNoticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyNoticeView.swift; sourceTree = "<group>"; };
-		C3F8624C10234AB791040004 /* PrivacyNoticeSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyNoticeSnapshotTests.swift; sourceTree = "<group>"; };
 		AF5ED24D4568F21DDE8084B7 /* Pods_AEPBrandConcierge.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AEPBrandConcierge.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B188D45564AEE6A04AA26CEC /* FnbButtonStyles.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbButtonStyles.swift; path = Fnb/Views/Components/FnbButtonStyles.swift; sourceTree = "<group>"; };
 		B6C8A8D300235DCA7C2130A1 /* ConciergeXDMContextStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConciergeXDMContextStore.swift; sourceTree = "<group>"; };
 		B83AC8F6176F39468E33F041 /* ComposerEditingViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerEditingViewTests.swift; sourceTree = "<group>"; };
 		B83AC8F6176F39468E33F051 /* ChatComposerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatComposerTests.swift; sourceTree = "<group>"; };
+		B8AE3C00B1AF786D4C5B1019 /* FnbCategoryChips.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbCategoryChips.swift; path = Fnb/Views/Components/FnbCategoryChips.swift; sourceTree = "<group>"; };
+		BA85B88677433D5F17D9AC9B /* FnbOrderSummary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbOrderSummary.swift; path = Fnb/Models/FnbOrderSummary.swift; sourceTree = "<group>"; };
+		C273655FB82E09A247F3E15E /* ParkWhizBookingStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkWhizBookingStore.swift; path = Parking/ParkWhiz/ParkWhizBookingStore.swift; sourceTree = "<group>"; };
+		C3F8624C10234AB791040002 /* PrivacyNoticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyNoticeView.swift; sourceTree = "<group>"; };
+		C3F8624C10234AB791040004 /* PrivacyNoticeSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyNoticeSnapshotTests.swift; sourceTree = "<group>"; };
+		C3F8624C10234AB791040006 /* LinkedTextFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkedTextFormatter.swift; sourceTree = "<group>"; };
 		C499727DAE8BD01BA05537D1 /* Pods_UnitTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_UnitTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7B820CCA777138E32C5028B /* FnbItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbItem.swift; path = Fnb/Models/FnbItem.swift; sourceTree = "<group>"; };
+		CA73B21659CC20E0B42E1F22 /* FnbStand.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbStand.swift; path = Fnb/Models/FnbStand.swift; sourceTree = "<group>"; };
 		CB8A6DBE18A82A94A689AF8E /* WhiteSpaceReservationSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhiteSpaceReservationSnapshotTests.swift; sourceTree = "<group>"; };
+		CC8F0E915051C0557AB5887B /* FnbStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbStyle.swift; path = Fnb/Theme/FnbStyle.swift; sourceTree = "<group>"; };
 		D000ECC120251120000000A0 /* ConciergeEventTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeEventTracker.swift; sourceTree = "<group>"; };
+		D4D4D7050087C2D602F1F73F /* FnbCustomizeSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbCustomizeSheet.swift; path = Fnb/Views/Sheets/FnbCustomizeSheet.swift; sourceTree = "<group>"; };
 		D593F447E7FFCBE0208FC8B5 /* Pods-ConciergeDemoApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ConciergeDemoApp.debug.xcconfig"; path = "Target Support Files/Pods-ConciergeDemoApp/Pods-ConciergeDemoApp.debug.xcconfig"; sourceTree = "<group>"; };
+		D7FC777D6B3A44EA8581B386 /* FnbReservedLines.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbReservedLines.swift; path = Fnb/Views/Components/FnbReservedLines.swift; sourceTree = "<group>"; };
+		D9F1181E23D1C094BCCA2F99 /* ParkWhizBookingSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkWhizBookingSheet.swift; path = Parking/ParkWhiz/ParkWhizBookingSheet.swift; sourceTree = "<group>"; };
 		DDCB026AE1D66F2D18D30A74 /* ConciergeResolveSessionTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConciergeResolveSessionTests.swift; sourceTree = "<group>"; };
 		E21378B0B68D3623005C3C79 /* ProductDetailCardViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailCardViewTests.swift; sourceTree = "<group>"; };
 		E3C0FF2BB74C9140EC5A5AE3 /* Pods-AEPBrandConcierge.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPBrandConcierge.debug.xcconfig"; path = "Target Support Files/Pods-AEPBrandConcierge/Pods-AEPBrandConcierge.debug.xcconfig"; sourceTree = "<group>"; };
+		E5414127CB482B3D055E9225 /* FnbMenuRuntime.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbMenuRuntime.swift; path = Fnb/State/FnbMenuRuntime.swift; sourceTree = "<group>"; };
 		E5EE8AC6DB678C5F5BEA41F8 /* MessageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageTests.swift; sourceTree = "<group>"; };
 		E72B9D4A1C5F63B08A2E7D31 /* ProductCardCarouselSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCardCarouselSnapshotTests.swift; sourceTree = "<group>"; };
 		E9057D312438A622C7A60A81 /* ConciergeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConciergeTests.swift; sourceTree = "<group>"; };
+		E958BB8E1C6D7F9BA664FBAB /* FnbOrderStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbOrderStore.swift; path = Fnb/State/FnbOrderStore.swift; sourceTree = "<group>"; };
 		E9E7DD31CC1B008B43BF0F97 /* GeoURLConverter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GeoURLConverter.swift; sourceTree = "<group>"; };
-		F00200000000000000000001 /* tapin2_stage_raw.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fixtures/tapin2_stage_raw.json; sourceTree = "<group>"; };
-		F00200000000000000000002 /* tapin2_stage_cart_add.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fixtures/tapin2_stage_cart_add.json; sourceTree = "<group>"; };
-		F00200000000000000000003 /* tapin2_stage_cart_add_single.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fixtures/tapin2_stage_cart_add_single.json; sourceTree = "<group>"; };
 		C7A51E0A2F9A000100CEE013 /* CtaSummaryURLBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CtaSummaryURLBuilder.swift; sourceTree = "<group>"; };
 		C7A51E0C2F9A000100CEE013 /* CtaSummaryURLBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CtaSummaryURLBuilderTests.swift; sourceTree = "<group>"; };
 		C7A51E0E2F9A000100CEE013 /* CtaButtonViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CtaButtonViewTests.swift; sourceTree = "<group>"; };
+		F00200000000000000000001 /* tapin2_stage_raw.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fixtures/tapin2_stage_raw.json; sourceTree = "<group>"; };
+		F00200000000000000000002 /* tapin2_stage_cart_add.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fixtures/tapin2_stage_cart_add.json; sourceTree = "<group>"; };
+		F00200000000000000000003 /* tapin2_stage_cart_add_single.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fixtures/tapin2_stage_cart_add_single.json; sourceTree = "<group>"; };
+		F25B8E38313ABF02B14423F6 /* FnbCarousel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FnbCarousel.swift; path = Fnb/Views/Components/FnbCarousel.swift; sourceTree = "<group>"; };
+		F67E1A2AB14216A31EE99BB5 /* ParkingEvent.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkingEvent.swift; path = Parking/Models/ParkingEvent.swift; sourceTree = "<group>"; };
+		FAA8D93BF1F538EEC2AEBA29 /* ParkingEventsCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParkingEventsCard.swift; path = Parking/Views/ParkingEventsCard.swift; sourceTree = "<group>"; };
 		FB42E7AE9D05AC522020848C /* Pods_ConciergeDemoApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ConciergeDemoApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		FE6132A7C818AB7E802856BA /* GeoURLConverterTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GeoURLConverterTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -827,18 +906,7 @@
 				249899AC2D67CCE30005CBD7 /* Preview Content */,
 				4C952FBF2E4BE8FD00772695 /* Resources */,
 				2483A3D22D767432004E6CDC /* AppDelegate.swift */,
-				AE0000010000000000000005 /* FnbModels.swift */,
-				AE0000010000000000000006 /* FnbCards.swift */,
-				AE0000010000000000000047 /* ParkingCards.swift */,
-				AE0000010000000000000050 /* PayloadRead.swift */,
-				AE0000010000000000000053 /* ParkWhizBooking.swift */,
 				AE0000010000000000000056 /* KingsHostContext.swift */,
-				AE0000010000000000000024 /* FnbMenuItemCard.swift */,
-				AE0000010000000000000030 /* FnbLocationTile.swift */,
-				AE0000010000000000000031 /* FnbCarousel.swift */,
-				AE0000010000000000000032 /* FnbQuantityControl.swift */,
-				AE0000010000000000000033 /* FnbCategoryChips.swift */,
-				AE0000010000000000000034 /* FnbCustomizeSheet.swift */,
 				4C9531502E4C1B7D00772695 /* Color+Brand.swift */,
 				249899AE2D67CCE30005CBD7 /* ConciergeDemoApp.swift */,
 				2483CCEE2D767499004E6CDC /* ConciergeTracker.swift */,
@@ -857,6 +925,44 @@
 				4CDB0DEB2F234567000B85D0 /* theme-all-properties.json */,
 				4CDB0DB42EC6E887000B85D0 /* theme-default.json */,
 				4CDB0DE72F123456000B85D0 /* themeDemo.json */,
+				2E65D19E623F4BF9A07E6172 /* IBMPlexSans-Regular.ttf */,
+				7E4B183E278E404C9264374E /* IBMPlexSans-OFL.txt */,
+				2DCD8CF893F64A0FB89815AA /* PayloadRead.swift */,
+				502DCBE42D3EDB43F6386FAA /* FnbHandoff.swift */,
+				023AAECCFFC21E29AD2D9347 /* FnbCardOptions.swift */,
+				AA269516DD9470F842C6F18F /* FnbCurrency.swift */,
+				C7B820CCA777138E32C5028B /* FnbItem.swift */,
+				54E12E49D1EB37D7468F7DF9 /* FnbLine.swift */,
+				BA85B88677433D5F17D9AC9B /* FnbOrderSummary.swift */,
+				CA73B21659CC20E0B42E1F22 /* FnbStand.swift */,
+				18880E5F2FDAA172380D6F19 /* FnbActionRuntime.swift */,
+				E5414127CB482B3D055E9225 /* FnbMenuRuntime.swift */,
+				E958BB8E1C6D7F9BA664FBAB /* FnbOrderStore.swift */,
+				CC8F0E915051C0557AB5887B /* FnbStyle.swift */,
+				01DEB8B8C552FDEB24DA88E9 /* FnbThemeValue.swift */,
+				59CD0FC5F29C2C4EE9690F49 /* FnbCartCard.swift */,
+				05A81830F7ED001FA6C47531 /* FnbLocationsCard.swift */,
+				578983553E691F5C8E0C0495 /* FnbMenuCard.swift */,
+				0038414C8EAEB8F5630B23A2 /* FnbBadge.swift */,
+				B188D45564AEE6A04AA26CEC /* FnbButtonStyles.swift */,
+				F25B8E38313ABF02B14423F6 /* FnbCarousel.swift */,
+				B8AE3C00B1AF786D4C5B1019 /* FnbCategoryChips.swift */,
+				13EB3B1AA13667C8BBCE5E57 /* FnbImage.swift */,
+				7E3244ACBB171BD0F3C37CE6 /* FnbQuantityControl.swift */,
+				D7FC777D6B3A44EA8581B386 /* FnbReservedLines.swift */,
+				A19F688652163951D64A61AB /* FnbTag.swift */,
+				D4D4D7050087C2D602F1F73F /* FnbCustomizeSheet.swift */,
+				1EF0CA97C3BA1CE82CE98EB7 /* FnbLocationTile.swift */,
+				171BC50A41CCC613E844CC59 /* FnbMenuItemCard.swift */,
+				F67E1A2AB14216A31EE99BB5 /* ParkingEvent.swift */,
+				76A397ACF04489910B03F745 /* ParkingEventTime.swift */,
+				133F5F3B5ABC74609D599FE8 /* ParkingEventsMapper.swift */,
+				D9F1181E23D1C094BCCA2F99 /* ParkWhizBookingSheet.swift */,
+				C273655FB82E09A247F3E15E /* ParkWhizBookingStore.swift */,
+				2C9CCB46A774CB2DA39C84F5 /* ParkWhizPurchase.swift */,
+				75EECD172349402F96464E09 /* ParkWhizWebView.swift */,
+				FAA8D93BF1F538EEC2AEBA29 /* ParkingEventsCard.swift */,
+				85093EF19E944A95D1BD2D12 /* FnbCardRegistration.swift */,
 			);
 			path = ConciergeDemoApp;
 			sourceTree = "<group>";
@@ -1254,6 +1360,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				4CF60BE22EF37E81008CE4F0 /* themeDemo.json in Resources */,
+				96D25597333742A5A10CAFE6 /* IBMPlexSans-Regular.ttf in Resources */,
+				5CD007B3026349008D9C5FF5 /* IBMPlexSans-OFL.txt in Resources */,
 				4CDB0DEA2F234567000B85D0 /* theme-all-properties.json in Resources */,
 				249899B32D67CCE30005CBD7 /* Preview Assets.xcassets in Resources */,
 				4C952FFB2E4BE8FD00772695 /* S2_Icon_AudioWave_20_N.svg in Resources */,
@@ -1536,19 +1644,8 @@
 				AE0000030000000000000015 /* NativeCardViewTests.swift in Sources */,
 				AE0000030000000000000018 /* MessageListViewNativeRowTests.swift in Sources */,
 				AE0000030000000000000016 /* AttachedPromptSuggestionsViewTests.swift in Sources */,
-				AE0000010000000000000017 /* FnbModels.swift in Sources */,
-				AE0000010000000000000026 /* FnbMenuItemCard.swift in Sources */,
-				AE0000010000000000000027 /* FnbCards.swift in Sources */,
-				AE0000010000000000000049 /* ParkingCards.swift in Sources */,
-				AE0000010000000000000052 /* PayloadRead.swift in Sources */,
-				AE0000010000000000000055 /* ParkWhizBooking.swift in Sources */,
 				AE0000010000000000000058 /* KingsHostContext.swift in Sources */,
 				AE0000010000000000000060 /* ParkWhizBookingTests.swift in Sources */,
-				AE0000010000000000000040 /* FnbLocationTile.swift in Sources */,
-				AE0000010000000000000041 /* FnbCarousel.swift in Sources */,
-				AE0000010000000000000042 /* FnbQuantityControl.swift in Sources */,
-				AE0000010000000000000043 /* FnbCategoryChips.swift in Sources */,
-				AE0000010000000000000044 /* FnbCustomizeSheet.swift in Sources */,
 				AE0000010000000000000028 /* FnbCardsTests.swift in Sources */,
 				AE0000010000000000000018 /* FnbModelsTests.swift in Sources */,
 				AE0000010000000000000046 /* LocalAssetImageViewTests.swift in Sources */,
@@ -1578,6 +1675,42 @@
 				8FF3F9C5826960C024A007F2 /* ConciergeTests.swift in Sources */,
 				5C6490E414BE8CEB6D219998 /* ConciergeXDMContextStoreTests.swift in Sources */,
 				75DDC0EEF67378753C51DA39 /* ConciergeResolveSessionTests.swift in Sources */,
+				FE416BC63B81B29CCEA1D4BD /* PayloadRead.swift in Sources */,
+				0751A77BCD21A0278CDD5C46 /* FnbHandoff.swift in Sources */,
+				B7A296A76E22E272B0FAEEC3 /* FnbCardOptions.swift in Sources */,
+				35C173ABAD98C35FF8E83548 /* FnbCurrency.swift in Sources */,
+				0AB875B2492913F7AE1139F9 /* FnbItem.swift in Sources */,
+				9E2279AB999D988E77531D6E /* FnbLine.swift in Sources */,
+				0717DCA492E68DFDCD83525C /* FnbOrderSummary.swift in Sources */,
+				0C8E093B21FA128804D0FC90 /* FnbStand.swift in Sources */,
+				6674AEDB1D7FC3CFD49C38AC /* FnbActionRuntime.swift in Sources */,
+				7D31B82928E15C1A40DEB18F /* FnbMenuRuntime.swift in Sources */,
+				A4BC85B10918D3EA4D858ED2 /* FnbOrderStore.swift in Sources */,
+				E20B0C6DDD12CD3AB90147B2 /* FnbStyle.swift in Sources */,
+				439A5FD2435D9FF4E0FFCB2F /* FnbThemeValue.swift in Sources */,
+				111835CC7DAFB3DE9AFB02F5 /* FnbCartCard.swift in Sources */,
+				5F5AB01BEF241A770F86F49E /* FnbLocationsCard.swift in Sources */,
+				A012E16CB2BB0199417A64EA /* FnbMenuCard.swift in Sources */,
+				7D0BACEF2C142272126B8458 /* FnbBadge.swift in Sources */,
+				344D4E07B3124E44557C38A7 /* FnbButtonStyles.swift in Sources */,
+				D7E523EA415356C4EBCCBE91 /* FnbCarousel.swift in Sources */,
+				B5B3E2F527E2E31D1D2C341D /* FnbCategoryChips.swift in Sources */,
+				584539767601EEAFF657CB73 /* FnbImage.swift in Sources */,
+				BD1FEF6B5E284CD0063B9986 /* FnbQuantityControl.swift in Sources */,
+				A4C786E2CAEBDFA46396C802 /* FnbReservedLines.swift in Sources */,
+				3EC8E6BC6EF9BBD477BA5CF3 /* FnbTag.swift in Sources */,
+				4A814488336AB9902C997C5D /* FnbCustomizeSheet.swift in Sources */,
+				48C0720F48B934B55D0629A0 /* FnbLocationTile.swift in Sources */,
+				A6FAA20D7A4B968E3CAA7598 /* FnbMenuItemCard.swift in Sources */,
+				E5B0744AE95F090700577A7D /* ParkingEvent.swift in Sources */,
+				1C64FA0B8364EED8F650D1F5 /* ParkingEventTime.swift in Sources */,
+				853DAECFBA4F0FFB1DE884DB /* ParkingEventsMapper.swift in Sources */,
+				7AE4CE173434940253D18BD0 /* ParkWhizBookingSheet.swift in Sources */,
+				6AA850D9CA383C5202A3A458 /* ParkWhizBookingStore.swift in Sources */,
+				D1D01B4FA6E1E33D5F528D36 /* ParkWhizPurchase.swift in Sources */,
+				65FF019692DEC9B403EDC4CF /* ParkWhizWebView.swift in Sources */,
+				6212CEAE6CE1E7B8804995C7 /* ParkingEventsCard.swift in Sources */,
+				D42FA9E11D002EF018CAC1CB /* FnbCardRegistration.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1586,18 +1719,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				2483A3D32D767436004E6CDC /* AppDelegate.swift in Sources */,
-				AE0000010000000000000015 /* FnbModels.swift in Sources */,
-				AE0000010000000000000016 /* FnbCards.swift in Sources */,
-				AE0000010000000000000048 /* ParkingCards.swift in Sources */,
-				AE0000010000000000000051 /* PayloadRead.swift in Sources */,
-				AE0000010000000000000054 /* ParkWhizBooking.swift in Sources */,
 				AE0000010000000000000057 /* KingsHostContext.swift in Sources */,
-				AE0000010000000000000025 /* FnbMenuItemCard.swift in Sources */,
-				AE0000010000000000000035 /* FnbLocationTile.swift in Sources */,
-				AE0000010000000000000036 /* FnbCarousel.swift in Sources */,
-				AE0000010000000000000037 /* FnbQuantityControl.swift in Sources */,
-				AE0000010000000000000038 /* FnbCategoryChips.swift in Sources */,
-				AE0000010000000000000039 /* FnbCustomizeSheet.swift in Sources */,
 				2483CCDD2D767499004E6CDC /* ConciergeTracker.swift in Sources */,
 				4CC11B2C2F68FAD300EEF226 /* LinkHandlingTestView.swift in Sources */,
 				4CC11B302F69312B00EEF226 /* LinkTestView.swift in Sources */,
@@ -1610,6 +1732,42 @@
 				3523A0148F1C41662548C065 /* BuyNowMockView.swift in Sources */,
 				41DAE6E472994C298C2E140A /* CheckoutView.swift in Sources */,
 				4C3A65D52E55446600EEEF3B /* UIKitDemoViewController.swift in Sources */,
+				0C233167CD6D3F57207C4934 /* PayloadRead.swift in Sources */,
+				ACB88E3135997820EEAD0218 /* FnbHandoff.swift in Sources */,
+				46BEBCC8779C1DA61C593ED2 /* FnbCardOptions.swift in Sources */,
+				2D45EB9A1CC755B3509F2843 /* FnbCurrency.swift in Sources */,
+				CA940FABE8F5BAA1EA43F455 /* FnbItem.swift in Sources */,
+				D2AAABFDC82F6B45EF0BA9ED /* FnbLine.swift in Sources */,
+				EA28862537590E8996865AEC /* FnbOrderSummary.swift in Sources */,
+				63EB268EED3F90049BCE2D4E /* FnbStand.swift in Sources */,
+				C0A33A6AD71A687754CD4317 /* FnbActionRuntime.swift in Sources */,
+				3C8A39A5A27C3DC021CD879E /* FnbMenuRuntime.swift in Sources */,
+				5CF2C4D83E389110D9BF726C /* FnbOrderStore.swift in Sources */,
+				229FE5936CDD70657FA87FB6 /* FnbStyle.swift in Sources */,
+				4394B46DFD06279BB53CEF7D /* FnbThemeValue.swift in Sources */,
+				2FC982CE4FBED8C0136F5277 /* FnbCartCard.swift in Sources */,
+				B17B3591046FBBA67BB11BCF /* FnbLocationsCard.swift in Sources */,
+				72D5CF2ABC9B82725F04C63E /* FnbMenuCard.swift in Sources */,
+				BBFA5D399626D5D797ABD984 /* FnbBadge.swift in Sources */,
+				BAD38E3F84E7AED9880EBADC /* FnbButtonStyles.swift in Sources */,
+				CE1964A824E8DE8DB4DA6AFA /* FnbCarousel.swift in Sources */,
+				74EB53514ABA1AD66B63D7A6 /* FnbCategoryChips.swift in Sources */,
+				B25C8FE99F9FC6BE80F5B7D8 /* FnbImage.swift in Sources */,
+				0426057C18919B43280916AF /* FnbQuantityControl.swift in Sources */,
+				13284429EAE46E1EC7A3EE15 /* FnbReservedLines.swift in Sources */,
+				48900FDB84A9875A6416ED37 /* FnbTag.swift in Sources */,
+				16AED7A763C36AF714A0BCB3 /* FnbCustomizeSheet.swift in Sources */,
+				D6C82C4986C3525A2B719CBE /* FnbLocationTile.swift in Sources */,
+				F09F3EC4481733DD63760649 /* FnbMenuItemCard.swift in Sources */,
+				A6F3C398A00E0A3906380702 /* ParkingEvent.swift in Sources */,
+				AE1024914B70B09AF757044E /* ParkingEventTime.swift in Sources */,
+				09F2BCE74A8A7CB36B4A92E6 /* ParkingEventsMapper.swift in Sources */,
+				18F5603AAC0C8F13E9030AEF /* ParkWhizBookingSheet.swift in Sources */,
+				BA3588BCF3BA4658A7C2F502 /* ParkWhizBookingStore.swift in Sources */,
+				B46303661D0076D32960465D /* ParkWhizPurchase.swift in Sources */,
+				6E0376AE3FEB8FA7F0C3857B /* ParkWhizWebView.swift in Sources */,
+				80E348E5ACFEF2746811DB96 /* ParkingEventsCard.swift in Sources */,
+				44CACE9EAD11966F1D301F80 /* FnbCardRegistration.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

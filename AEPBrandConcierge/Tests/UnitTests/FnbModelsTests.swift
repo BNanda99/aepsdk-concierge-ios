@@ -58,7 +58,7 @@ final class FnbModelsTests: XCTestCase {
 
     @MainActor
     func testLatestTranscriptMenuRemainsActionableWhenAppearanceOrderDiffers() throws {
-        FnbCardRegistration.register()
+        registerKingsCardRenderers()
         let session = UUID().uuidString
         let controller = ChatController(configuration: nil,
             chatService: MockChatService(configuration: ConciergeConfiguration()), speechCapturer: nil, speaker: nil)
@@ -153,7 +153,7 @@ final class FnbModelsTests: XCTestCase {
                                      instructions: FnbInstructionsConfig(maxLength: 500),
                                      addToCartLabel: "Add item",
                                      cartBar: FnbCartBarConfig(label: "Order", showCount: false))
-        let cartOptions = FnbCartOptions(currencyCode: "1n!", showMoreLabel: " ")
+        let cartOptions = FnbCartOptions(currencyCode: "1n!")
 
         XCTAssertEqual(quantity.minimum, 1)
         XCTAssertEqual(quantity.maximum, 99)
@@ -164,7 +164,6 @@ final class FnbModelsTests: XCTestCase {
         XCTAssertEqual(options.addToCartLabel, "Add item")
         XCTAssertFalse(options.cartBar.showCount)
         XCTAssertEqual(cartOptions.currencyCode, "USD")
-        XCTAssertNil(cartOptions.showMoreLabel)
     }
 
     func testLocationStableOrderAndCatalogFilter() {
@@ -254,7 +253,7 @@ final class FnbModelsTests: XCTestCase {
         XCTAssertEqual(String(data: data, encoding: .utf8),
                        #"{"_sacramentokings":{"conciergeAction":{"addToCart":{"products":[{"locationId":123456,"#
                        + #""modifierGroups":[{"isMultiSelect":false,"modifiers":[{"id":4501,"isSelected":true}]}],"#
-                       + #""productId":789012,"quantity":2},{"locationId":123456,"#
+                       + #""note":"No ice","productId":789012,"quantity":2},{"locationId":123456,"#
                        + #""productId":405,"quantity":1}]}}}}"#)
         XCTAssertNil(first["actionId"])
         let root = try XCTUnwrap(first["_sacramentokings"] as? [String: Any])
@@ -488,12 +487,12 @@ final class FnbModelsTests: XCTestCase {
     func testFnbStyleUsesVariablesDecodedFromTheme() throws {
         let json = """
         {"theme":{"--fnb-text-primary-color":"#1256ab","--fnb-tile-width":140,
-        "--fnb-text-accent-color":"#C9A6FF","--fnb-accent-color":"#8921FE",
+        "--fnb-text-accent-color":"#BB6DFF","--fnb-accent-color":"#8921FE",
         "--fnb-card-corner-radius":"20px","--simple-card-disabled-opacity":0.8}}
         """
         let theme = try JSONDecoder().decode(ConciergeTheme.self, from: Data(json.utf8))
         XCTAssertEqual(FnbStyle.primaryText(theme).toHexString(), "#1256AB")
-        XCTAssertEqual(FnbStyle.textAccent(theme).toHexString(), "#C9A6FF")
+        XCTAssertEqual(FnbStyle.textAccent(theme).toHexString(), "#BB6DFF")
         XCTAssertEqual(FnbStyle.accent(theme).toHexString(), "#8921FE")
         XCTAssertEqual(FnbStyle.tileWidth(theme), 140)
         XCTAssertEqual(FnbStyle.cardRadius(theme), 20)
@@ -688,16 +687,9 @@ final class FnbModelsTests: XCTestCase {
                         copy: "again", canSend: true)
         XCTAssertEqual(sent.count, 1, "unconfirmed lookups stay blocked")
 
-        runtime.perform(key: "showMore", hint: FnbHandoff.showMoreText,
-                        fields: { ["actionId": $0, "orderId": "o1"] }, copy: FnbHandoff.showMoreText,
-                        canSend: true)
+        runtime.perform(key: "location:404", hint: FnbHandoff.viewMenuHint,
+                        fields: { ["actionId": $0, "orderId": "o1"] }, copy: "leak", canSend: true)
         XCTAssertEqual(sent.count, 1, "lookups reject payloads that leak an action ID")
-        runtime.perform(key: "showMore", hint: FnbHandoff.showMoreText,
-                        fields: { _ in FnbHandoff.viewMenu(locationId: "303") }, copy: FnbHandoff.showMoreText,
-                        canSend: true)
-        XCTAssertEqual(sent.last?.0, "Show more restaurants")
-        XCTAssertEqual(sent.last?.2, "Show more restaurants")
-        XCTAssertNil(sent.last?.1["actionId"])
         XCTAssertFalse(FnbHandoff.viewMenu(locationId: "stand A").isEmpty)
         XCTAssertTrue(FnbHandoff.viewMenu(locationId: " ").isEmpty)
     }
@@ -720,6 +712,7 @@ final class FnbModelsTests: XCTestCase {
             "locationId": Int64(303),
             "productId": Int64(404),
             "quantity": 2,
+            "note": "local note",
             "modifierGroups": [
                 ["isMultiSelect": false, "modifiers": [["id": Int64(10), "isSelected": true]]],
                 ["isMultiSelect": true, "modifiers": [
@@ -864,7 +857,7 @@ final class FnbModelsTests: XCTestCase {
         let ready = expectation(description: "MobileCore event hub started")
         MobileCore.registerExtensions([]) { ready.fulfill() }
         await fulfillment(of: [ready], timeout: 5)
-        FnbCardRegistration.register()
+        registerKingsCardRenderers()
         let store = FnbCardRegistration.orders
         let parking = ParkWhizBookingStore.shared
         parking.receive(["source": "ParkWhiz", "action": "purchase",
@@ -1368,5 +1361,102 @@ final class FnbModelsTests: XCTestCase {
         XCTAssertTrue(action.unconfirmed.isEmpty)
         completions[1](.success(()))
         XCTAssertNil(action.activeAction)
+    }
+
+    func testAddToCartSendsSanitizedItemAndOrderNotesOnlyWhenPresent() throws {
+        func add(_ fields: [String: Any]?) throws -> [String: Any] {
+            let root = try XCTUnwrap(fields?["_sacramentokings"] as? [String: Any])
+            let actions = try XCTUnwrap(root["conciergeAction"] as? [String: Any])
+            return try XCTUnwrap(actions["addToCart"] as? [String: Any])
+        }
+        let noted = FnbLine(id: "1", name: "Soda", quantity: 1, locationId: "2",
+                            note: "  No\u{0007} ice\n\tplease \u{202E}", selectedModifiers: [])
+        let blank = FnbLine(id: "3", name: "Nachos", quantity: 2, locationId: "2",
+                            note: " \n\t ", selectedModifiers: [])
+        let fields = try XCTUnwrap(FnbHandoff.addToCart(lines: [noted, blank], orderNote: " Seat 12, row C "))
+        let data = try JSONSerialization.data(withJSONObject: fields, options: [.sortedKeys])
+        XCTAssertEqual(String(data: data, encoding: .utf8),
+                       #"{"_sacramentokings":{"conciergeAction":{"addToCart":{"note":"Seat 12, row C","products":["#
+                       + #"{"locationId":2,"note":"No ice please","productId":1,"quantity":1},"#
+                       + #"{"locationId":2,"productId":3,"quantity":2}]}}}}"#)
+
+        for orderNote in [nil, "", "   ", "\u{0000}\n"] as [String?] {
+            let action = try add(FnbHandoff.addToCart(lines: [blank], orderNote: orderNote))
+            XCTAssertNil(action["note"], "blank order notes are omitted, never null or empty")
+            let products = try XCTUnwrap(action["products"] as? [[String: Any]])
+            XCTAssertNil(products[0]["note"])
+        }
+    }
+
+    func testNoteSanitizerClampsWithoutEllipsisOrSplittingCharacters() throws {
+        let long = String(repeating: "a", count: 200)
+        XCTAssertEqual(FnbNote.sanitize(long), String(repeating: "a", count: 140))
+        XCTAssertFalse(try XCTUnwrap(FnbNote.sanitize(long)).hasSuffix("…"))
+
+        let family = "👨‍👩‍👧‍👦"
+        let boundary = String(repeating: "a", count: 139) + "👍"
+        let clamped = try XCTUnwrap(FnbNote.sanitize(boundary))
+        XCTAssertEqual(clamped, String(repeating: "a", count: 139), "a surrogate pair is never split")
+        XCTAssertEqual(FnbNote.sanitize(String(repeating: "a", count: 138) + "👍"),
+                       String(repeating: "a", count: 138) + "👍")
+        let grapheme = try XCTUnwrap(FnbNote.sanitize(String(repeating: "b", count: 130) + family))
+        XCTAssertEqual(grapheme, String(repeating: "b", count: 130), "a grapheme cluster is dropped whole")
+        let emoji = try XCTUnwrap(FnbNote.sanitize(String(repeating: "👍", count: 100)))
+        XCTAssertEqual(emoji.utf16.count, 140)
+        XCTAssertEqual(FnbNote.clamp(String(repeating: "👍", count: 3), maxLength: 5), "👍👍")
+        XCTAssertEqual(FnbNote.sanitize("Café\r\nno  ice"), "Café no ice")
+        XCTAssertNil(FnbNote.sanitize("\u{0001}\u{001F}\u{007F}"))
+        XCTAssertEqual(FnbNote.sanitize(" x ", maxLength: 1), "x")
+    }
+
+    @MainActor
+    func testMenuRuntimeSanitizesNotesOnAddAndRestoreAndSendsThem() throws {
+        var saved: [String: Any] = [:]
+        var sent: [[String: Any]] = []
+        let runtime = FnbMenuRuntime(state: [:], save: { saved = $0 },
+                                     send: { _, fields, copy, done in
+                                         sent.append(fields)
+                                         XCTAssertTrue(copy.contains("(No ice)"))
+                                         done(.success(()))
+                                     })
+        runtime.add(FnbLine(id: "1", name: "Soda", quantity: 1, locationId: "2",
+                            note: " No   ice ", selectedModifiers: []))
+        runtime.add(FnbLine(id: "1", name: "Soda", quantity: 1, locationId: "2",
+                            note: "No ice", selectedModifiers: []))
+        runtime.add(FnbLine(id: "1", name: "Soda", quantity: 1, locationId: "2",
+                            note: "   ", selectedModifiers: []))
+        XCTAssertEqual(runtime.draft.map(\.note), ["No ice", nil])
+        XCTAssertEqual(runtime.draft.map(\.quantity), [2, 1])
+
+        let tampered = [FnbLine(id: "1", name: "Soda", quantity: 1, locationId: "2",
+                                note: "\u{0007}" + String(repeating: "z", count: 300), selectedModifiers: [])]
+        let cart = try XCTUnwrap(String(data: JSONEncoder().encode(tampered), encoding: .utf8))
+        let restored = FnbMenuRuntime(state: ["cart": cart, "status": "draft", "rev": 1], save: { _ in },
+                                      send: { _, _, _, _ in })
+        XCTAssertEqual(restored.draft.first?.note, String(repeating: "z", count: 140))
+
+        runtime.submit(locationId: "2", venueId: nil, eventId: nil, orderNote: "Seat 12", canSend: true)
+        XCTAssertEqual(runtime.status, "added")
+        XCTAssertNotNil(saved["cart"])
+        let root = try XCTUnwrap(sent.first?["_sacramentokings"] as? [String: Any])
+        let add = try XCTUnwrap((root["conciergeAction"] as? [String: Any])?["addToCart"] as? [String: Any])
+        XCTAssertEqual(add["note"] as? String, "Seat 12")
+        let products = try XCTUnwrap(add["products"] as? [[String: Any]])
+        XCTAssertEqual(products.map { $0["note"] as? String }, ["No ice", nil])
+    }
+
+    func testOrderSummaryParsesSanitizedOrderAndItemNotes() throws {
+        let summary = try XCTUnwrap(FnbOrderSummary.map([
+            "id": 1, "note": "  Deliver to\nseat 12 ",
+            "items": [["id": 9, "quantity": 1, "product": ["title": "Soda"], "note": "   "]]
+        ], fallbackId: nil))
+        XCTAssertEqual(summary.note, "Deliver to seat 12")
+        XCTAssertNil(summary.lines[0].note)
+        XCTAssertNil(try XCTUnwrap(FnbOrderSummary.map(["id": 1, "note": NSNull()], fallbackId: nil)).note)
+    }
+
+    func testMenuOptionsDisableItemNotesByDefaultAndAllowEnabling() {
+        XCTAssertNil(FnbMenuOptions().instructions)
+        XCTAssertEqual(FnbMenuOptions(instructions: .notesEnabled).instructions?.maxLength, 140)
     }
 }

@@ -70,6 +70,27 @@ final class FnbCardsTests: XCTestCase {
         XCTAssertNil(incomplete.emptyStateMessage)
     }
 
+    func testPaidBannerIsHiddenOnlyForCompleteEmptyCart() {
+        let context: [String: Any] = ["cardId": UUID().uuidString]
+        let paidEmpty = FnbCartCard(
+            element: ["entity_info": ["id": "123", "items": [], "isPaidInFull": true]],
+            context: context, saveState: { _ in }, options: .stage, openCheckout: nil)
+        let paidWithItems = FnbCartCard(
+            element: ["entity_info": [
+                "id": "124", "isPaidInFull": true,
+                "items": [["id": "line-1", "quantity": 1, "pricePer": 800,
+                           "product": ["title": "Churro"]]]
+            ]],
+            context: context, saveState: { _ in }, options: .stage, openCheckout: nil)
+        let paidIncomplete = FnbCartCard(
+            element: ["entity_info": ["id": "125", "items": [NSNull()], "isPaidInFull": true]],
+            context: context, saveState: { _ in }, options: .stage, openCheckout: nil)
+
+        XCTAssertFalse(paidEmpty.showsPaidBanner)
+        XCTAssertTrue(paidWithItems.showsPaidBanner)
+        XCTAssertTrue(paidIncomplete.showsPaidBanner)
+    }
+
     func testQuantityControlFitsMenuItemCard() throws {
         let item = try XCTUnwrap(FnbItem.map([entry]).first)
         let row = FnbMenuItemCard(item: item, currencyCode: "USD", quantity: 2,
@@ -169,7 +190,7 @@ final class FnbCardsTests: XCTestCase {
         {"conversationId":"conv","interactionId":"turn","state":"completed","response":{"message":"","multimodalElements":\
         {"elements":[{"id":"null","entityId":"null","type":"custom","rendererId":"kings.fnbcart","cardType":"kings.fnbcart","entity_info":\(order)}]}}}
         """
-        FnbCardRegistration.register()
+        registerKingsCardRenderers()
         let payload = try CardJSONValue.decode(ConversationPayload.self, from: Data(chunk.utf8))
         XCTAssertEqual(payload.response?.message, "")
         let elements = try XCTUnwrap(payload.response?.multimodalElements?.elements)
